@@ -1,0 +1,9 @@
+﻿{
+  "positions": [
+    {"asset": "Tesouro Selic", "weight": 30, "asset_class": "renda_fixa", "sector": "governo", "region": "brasil"},
+    {"asset": "Tesouro IPCA+", "weight": 25, "asset_class": "renda_fixa", "sector": "governo", "region": "brasil"},
+    {"asset": "Acao banco", "weight": 20, "asset_class": "acoes", "sector": "financeiro", "region": "brasil"},
+    {"asset": "Acao petroleo", "weight": 15, "asset_class": "acoes", "sector": "energia", "region": "brasil"},
+    {"asset": "ETF S&P 500", "weight": 10, "asset_class": "acoes", "sector": "diversificado", "region": "eua"}
+  ]
+}

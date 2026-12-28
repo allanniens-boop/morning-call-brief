@@ -1,0 +1,22 @@
+# Notícias (RSS) e canais do YouTube. Para um canal, copie o "ID do canal"
+# na página dele e descomente o exemplo.
+sources:
+  - {id: infomoney_mercados, category: morning_call, url: "https://www.infomoney.com.br/mercados/feed/"}
+  - {id: agenciabrasil_economia, category: morning_call, url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"}
+  - {id: infomoney_mundo, category: geopolitics, url: "https://www.infomoney.com.br/mundo/feed/"}
+  # - {id: meu_canal, category: morning_call, youtube_channel_id: "UC..."}
+
+max_news_per_source: 8
+max_videos_per_run: 2
+
+# Feriados sem pregão (confira no calendário da B3 a cada ano)
+holidays: ["2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01", "2027-02-08", "2027-02-09",
+           "2027-03-26", "2027-04-21", "2027-05-27", "2027-09-07", "2027-10-12",
+           "2027-11-02", "2027-11-15", "2027-12-24", "2027-12-31"]
+
+# Palavras que ligam uma notícia a um setor da carteira
+keywords:
+  governo: [selic, tesouro, ipca, juros, inflação, fiscal, copom]
+  financeiro: [banco, bancos, crédito, itaú, bradesco]
+  energia: [petróleo, petrobras, brent, opep]
+  diversificado: ["s&p", fed, "wall street", eua, nasdaq]

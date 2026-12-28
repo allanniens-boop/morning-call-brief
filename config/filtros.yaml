@@ -1,0 +1,5 @@
+# Uma notícia entra se citar uma palavra da carteira (sources.yaml) ou destas listas.
+max_news_per_source: 30
+macro: [copom, selic, inflação, ipca, juros, câmbio, dólar, fiscal, pib, "banco central", "dívida pública", arcabouço, ibovespa]
+geopolitica: [guerra, sanções, tarifas, china, rússia, ucrânia, irã, israel, opep, "oriente médio", fed]
+ignorar: [bolsa família, mega-sena, loteria, concurso, "compras de natal", futebol]

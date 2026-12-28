@@ -1,0 +1,17 @@
+.venv/
+.env
+__pycache__/
+data/raw/
+data/reports_raw/
+data/macro_store/
+data/normalized/
+data/reports/
+data/videos.txt
+data/portfolio.json
+
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/portfolio.json
+code
