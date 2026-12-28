@@ -8,6 +8,7 @@ from pathlib import Path
 import yaml
 
 from src.delivery.notifier import save_report
+from src.ingest.anbima_download import download_ettj
 from src.ingest.bcb_fetcher import fetch_selic, to_document
 from src.ingest.di_parser import parse_ettj
 from src.ingest.feeds import fetch_feed
@@ -114,6 +115,8 @@ def main():
         print("Documentos novos:", save_new(STORE, new_docs))
         docs = load_store(STORE)
 
+    if not args.dry_run and not download_ettj(Path("data/reports_raw/ettj.csv"), now):
+        warnings.append("Curva nova indisponivel; usando o arquivo atual.")
     anchors = collect_anchors(now, warnings)
     for doc in anchors:
         if doc.category == "di_rates":
